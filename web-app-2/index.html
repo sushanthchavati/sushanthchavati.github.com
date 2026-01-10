@@ -1,17 +1,24 @@
 <!DOCTYPE html>
+<html lang="en">
 <head>
-     
-      <link rel = "stylesheet" href  = "styles.css" />
-      <script src  = "script.js" defer></script>
-       <title>Document</title>
+    <meta charset="UTF-8">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
 </head>
+
 <body>
     <h1>web-app-1</h1>
-    <div>
-        <p><input type = "text" /></p>
-        <p><input type = "password" /></p>
-        <p><button>Log In</button></p>
+
+    <div class="1-box" allign="centre">
+        <h2 allign="centre">login</h2>
+        <p><input type="text" placeholder="Username"></p>
+        <p><input type="password" placeholder="Password"></p>
+        <p><button class="login-btn" onclick="login">Log In</button></p>
         <hr>
         <p><button>Create Account</button></p>
-    </div> 
+        <p><button class="create-btn" onclick="resiter">Resister</button></p>
+    </div>
 </body>
+</html>

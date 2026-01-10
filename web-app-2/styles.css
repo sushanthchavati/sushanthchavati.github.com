@@ -1,4 +1,15 @@
-.login-btn{
-    color : red
-    background color:brown
+.login-btn {
+    margin:0px;
+    padding:0px;
+    color: red;
+    background-color: white;
+    border-radius: 5px;
+    border:2px navy;
 }
+.create-btn{
+    color:aqua;
+    background-color: teal;
+    border-radius: 5px;
+    border:2px navy;
+}
+
