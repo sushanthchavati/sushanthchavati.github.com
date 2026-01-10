@@ -1,13 +1,19 @@
 .login-btn{
-    background-color: blue;
-    color: white;
-    border-radius:5px;
-    border: none;
+    color:rgb(35, 46, 58);
+    background-color:rgb(86, 168, 209);
+    border-radius: 5px;
 }
-
 .register-btn{
-    background-color: green;
-    color: white;
-     border-radius:5px;
-    border: none;
+    color:rgb(144, 163, 183);
+    background-color:rgb(6, 62, 108);
+    border-radius: 5px;
+}
+.l-box{
+    border: 2px solid rgb(39, 39, 39);
+    background-color: rgb(154, 189, 197);
+    border-left: 8px solid rgb(10, 169, 190);
+    border-radius: 10px;
+    width: 200px;
+    padding: 20px;
+    margin: 5% auto;
 }
