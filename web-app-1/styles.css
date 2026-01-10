@@ -1,0 +1,9 @@
+.row{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: centre;
+}
+.box{
+    margin: 5px;
+    border: 2px solid red;
+}
